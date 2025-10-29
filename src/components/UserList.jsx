@@ -22,6 +22,7 @@ function UserList({users,handleDeleteUser,handleUpdateUser}){
           <td>{userObj.dob}</td>
           <td>{userObj.email}</td>
           <td><button className="btn btn-danger" onClick={()=>handleDeleteUser(userObj.id)}>x</button></td>
+          <td><button className="btn btn-warning" onClick={()=>handleUpdateUser(userObj)}>🖋️</button></td>
         </tr>))}
       
       </tbody>

@@ -1,3 +1,37 @@
 {
-  "users": []
+  "users": [
+    {
+      "id": "a0df",
+      "username": "Sathwik",
+      "dob": "2006-08-29",
+      "email": "sathwikvojjala300@gmail.com"
+    },
+    {
+      "id": "aa99"
+    },
+    {
+      "id": "7294",
+      "username": "iMRANeawljk",
+      "dob": "2013-07-07",
+      "email": "imran@gmail.com"
+    },
+    {
+      "id": "0acf",
+      "username": "batti",
+      "dob": "2006-08-29",
+      "email": "maheshn@gmail.com"
+    },
+    {
+      "id": "a129",
+      "username": "",
+      "dob": "",
+      "email": ""
+    },
+    {
+      "id": "d577",
+      "username": "",
+      "dob": "",
+      "email": ""
+    }
+  ]
 }
