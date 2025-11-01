@@ -6,7 +6,7 @@ import { Modal } from "react-bootstrap";
 import { useForm } from "react-hook-form";
 
 function UserInfo() {
-  let { register, handleSubmit,setValue } = useForm();
+  let { register, handleSubmit, setValue } = useForm();
 
   // user state
   let [users, setUsers] = useState([]);
@@ -62,10 +62,10 @@ function UserInfo() {
     // open modal
     handleShow();
     // display data of existing user in edit form
-    setValue("id",userObjectToEdit.id)
-    setValue("username",userObjectToEdit.username)
-    setValue("dob",userObjectToEdit.dob)
-    setValue("email",userObjectToEdit.email)
+    setValue("id", userObjectToEdit.id);
+    setValue("username", userObjectToEdit.username);
+    setValue("dob", userObjectToEdit.dob);
+    setValue("email", userObjectToEdit.email);
   };
   const handleReadUsers = async () => {
     let res = await fetch("http://localhost:3000/users");
@@ -77,16 +77,15 @@ function UserInfo() {
     // console.log(modifiedUserObj);
     handleClose();
     // update existing user in json-server with modified user object(HTTP PUT)
-    let res=await fetch(`http://localhost:3000/users/${modifiedUserObj.id}`,{
-      method:"PUT",
-      headers:{"Content-Type":"application/json"},
-      body:JSON.stringify(modifiedUserObj)
-    }
-    );
+    let res = await fetch(`http://localhost:3000/users/${modifiedUserObj.id}`, {
+      method: "PUT",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(modifiedUserObj),
+    });
     console.log(res);
-    if(res.status===200){
+    if (res.status === 200) {
       // read latest details
-      handleReadUsers()
+      handleReadUsers();
     }
   };
 
